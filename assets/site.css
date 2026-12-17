@@ -1,0 +1,66 @@
+@font-face{font-family:Inter;src:url(Inter-Regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(Inter-SemiBold.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url(SpaceGrotesk-Bold.ttf);font-weight:700;font-display:swap}
+:root{color-scheme:light;--indigo:#1e2a5a;--papel:#f7f4ee;--ambar:#f2a93b;--azul:#3b5bdb;--tinta:#17171a;--suave:#5e5b55;--linha:#d6d1c7}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--papel);color:var(--tinta);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.2rem,5vw,3.6rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.6rem,3vw,2.2rem)}
+h3{font-size:1.2rem}
+p{margin:0}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--ambar);outline-offset:3px;border-radius:4px}
+.faixa{padding:clamp(48px,7vw,96px) max(5vw,20px)}
+.dentro{max-width:1120px;margin:auto}
+.indigo{background:var(--indigo);color:var(--papel)}
+header.topo{padding:20px max(5vw,20px)}
+.topo .dentro{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.marca{display:flex;align-items:center;gap:12px;font:700 1.25rem "Space Grotesk",system-ui,sans-serif;text-decoration:none;min-height:44px}
+.marca img{width:40px;border-radius:9px;box-shadow:0 0 0 1px #f7f4ee33}
+.topo .sair{display:inline-flex;align-items:center;min-height:44px}
+
+/* Abertura */
+.abre{padding-top:clamp(24px,4vw,56px);overflow:clip}
+.abre .dentro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
+.abre p{font-size:1.15rem;margin-top:20px;max-width:32em;color:#dedfe8}
+.abre .loja{display:inline-block;margin-top:32px;padding:14px 22px;border-radius:14px;background:var(--ambar);color:#3a2600;font-size:1.05rem;font-weight:600;text-decoration:none}
+.abre .nota{font-size:.95rem;margin-top:14px}
+.leque{position:relative;aspect-ratio:1/1.02}
+.leque img{position:absolute;width:62%;border-radius:14px;box-shadow:0 18px 40px #0a102b80}
+.leque img:nth-child(1){left:0;top:3%;transform:rotate(-7deg)}
+.leque img:nth-child(2){right:0;bottom:3%;transform:rotate(5deg)}
+
+/* Passos */
+.passos{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.passos li{border-top:3px solid var(--tinta);padding-top:18px}
+.passos p,.lista p{color:var(--suave);margin-top:8px}
+.duas{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,88px);align-items:center}
+.branco{background:#fff}
+.duas img{border-radius:14px;width:min(100%,380px);margin:auto}
+.lista{display:grid;gap:24px;margin-top:28px}
+.privado .dentro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,6vw,88px)}
+.privado p+p{margin-top:16px}
+
+/* Página legal */
+.legal{max-width:720px;margin:auto}
+.legal h2{margin-top:64px}
+.legal h3{margin-top:36px}
+.legal p,.legal ul{margin:12px 0 0}
+.legal ul{padding-left:1.2em}
+.legal li+li{margin-top:8px}
+.legal .resumo{margin-top:28px;padding:24px;background:#fff;border-radius:14px}
+.legal nav{display:flex;flex-wrap:wrap;gap:4px 24px;margin-top:20px}
+.legal nav a{display:inline-flex;align-items:center;min-height:44px}
+.data{color:var(--suave)}
+
+footer{padding:32px max(5vw,20px);border-top:1px solid var(--linha);font-size:.95rem}
+footer .dentro{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 28px}
+footer nav{display:flex;flex-wrap:wrap;gap:0 24px}
+footer a,footer span{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:760px){
+ .abre .dentro,.duas,.privado .dentro,.passos{grid-template-columns:minmax(0,1fr)}
+ .leque{width:min(100%,420px);margin:auto}
+}

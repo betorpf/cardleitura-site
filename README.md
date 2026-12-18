@@ -1,4 +1,4 @@
-# Site do Cardleitura
+# Site do CardLeitura
 
 Site estático, sem etapa de build, para `https://cardleitura.betorpf.com.br`.
 
